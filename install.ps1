@@ -767,8 +767,8 @@ function Step-7-TestAndPublish {
     if (-not $DryRun) {
         $autoStart = Read-Choice "是否需要设置 OpenClaw 开机自启服务？" @("y", "n") "y"
         if ($autoStart -eq "y") {
-            openclaw gateway install
-            Write-Success "已配置开机自启。"
+            try { openclaw gateway install } catch { Write-WarningMsg "安装开机自启失败（可稍后手动执行 openclaw gateway install）" }
+            Write-Success "已尝试配置开机自启。"
         }
     }
     
