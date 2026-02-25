@@ -66,7 +66,7 @@ function Read-Input {
         [string]$Default = "",
         [switch]$AllowBack
     )
-    $promptText = if ($Default) { "$Prompt [$Default]: " } else { "$Prompt: " }
+    $promptText = if ($Default) { "${Prompt} [${Default}]: " } else { "${Prompt}: " }
     while ($true) {
         Write-Host $promptText -ForegroundColor Cyan -NoNewline
         $input = Read-Host
@@ -91,7 +91,7 @@ function Read-Secure {
         [switch]$AllowBack
     )
     while ($true) {
-        Write-Host "$Prompt: " -ForegroundColor Cyan -NoNewline
+        Write-Host "${Prompt}: " -ForegroundColor Cyan -NoNewline
         $secureString = Read-Host -AsSecureString
         $input = [System.Runtime.InteropServices.Marshal]::PtrToStringAuto([System.Runtime.InteropServices.Marshal]::SecureStringToBSTR($secureString))
         
