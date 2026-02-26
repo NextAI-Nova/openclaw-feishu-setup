@@ -62,13 +62,11 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 
 ### 第 0 步：运行安装脚本
 
-按上面的“一行命令”运行后，脚本会自动完成：
+按上面的"一行命令"运行后，脚本会自动完成：
 
 - 检测系统类型（macOS / Linux / Windows）
 - 检测并安装 **Node.js ≥ 22**（若缺失或版本过低）
 - 检测并安装/升级 **OpenClaw**（`openclaw@latest`）
-
-（截图占位：终端检测与安装依赖）
 
 ---
 
@@ -80,7 +78,9 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 
 按提示注册并创建 API Key，然后把形如 `sk-...` 的 Key 粘贴回终端。
 
-（截图占位：NextAI 创建 API Key 页面）
+![创建令牌页面](https://files.catbox.moe/k4hqc0.jpg)
+
+![分组选择 — 推荐 claude-特价](https://files.catbox.moe/xyx9zs.jpg)
 
 ---
 
@@ -92,8 +92,6 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 - Claude 特价：Claude Sonnet 4.6（推荐）/ Claude Opus 4.6
 - GPT 特价：GPT-5.2
 - Gemini 特价：Gemini 3 Pro
-
-（截图占位：终端选择模型界面）
 
 ---
 
@@ -111,7 +109,7 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 
 完成后回到终端，按回车继续。
 
-（截图占位：飞书开放平台创建应用）
+![创建企业自建应用](https://files.catbox.moe/wrltfy.jpg)
 
 ---
 
@@ -123,7 +121,7 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 - **App Secret**（脚本会隐藏输入，不会回显）
 - 机器人名称（默认：`AI助手`，可自定义）
 
-（截图占位：飞书应用 App ID / App Secret）
+![凭证与基础信息](https://files.catbox.moe/bh7yla.jpg)
 
 ---
 
@@ -140,7 +138,9 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 1. 在「批量导入」里粘贴
 2. 确认导入
 
-（截图占位：飞书权限管理批量导入）
+![批量导入权限](https://files.catbox.moe/3fbcin.jpg)
+
+![确认导入权限](https://files.catbox.moe/56fm8k.jpg)
 
 ---
 
@@ -154,7 +154,9 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 
 完成后回到终端按回车继续。
 
-（截图占位：飞书开启机器人能力）
+![添加机器人能力](https://files.catbox.moe/vigd16.jpg)
+
+![填写机器人名称](https://files.catbox.moe/i5lkju.jpg)
 
 #### 6b. 配置事件订阅（长连接）
 
@@ -163,7 +165,9 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 - **长连接模式**
 - 订阅事件：`im.message.receive_v1`
 
-（截图占位：飞书事件订阅配置）
+![选择长连接并保存](https://files.catbox.moe/lgs09z.jpg)
+
+![添加事件](https://files.catbox.moe/uymdv0.jpg)
 
 > 此阶段脚本会生成 OpenClaw 配置，并启动 OpenClaw Gateway，准备接收飞书消息。
 
@@ -179,7 +183,9 @@ irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install
 
 脚本会检测配对码并询问是否自动批准，并可选设置开机自启（`openclaw gateway install`）。
 
-（截图占位：飞书发布应用与测试对话）
+![创建版本](https://files.catbox.moe/ask7qj.jpg)
+
+![飞书对话效果](https://files.catbox.moe/p39wp5.jpg)
 
 ---
 
