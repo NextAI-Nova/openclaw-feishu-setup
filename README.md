@@ -15,13 +15,13 @@
 - **macOS / Linux**：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/NextAI-Nova/openclaw-feishu-setup/main/install.sh | bash
 ```
 
 - **Windows（PowerShell）**：
 
 ```powershell
-irm https://raw.githubusercontent.com/ivanhxy/openclaw-feishu-setup/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/NextAI-Nova/openclaw-feishu-setup/main/install.ps1 | iex
 ```
 
 ---
